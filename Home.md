@@ -1,1 +1,1 @@
-Welcome to the paxel wiki!
+пекц
